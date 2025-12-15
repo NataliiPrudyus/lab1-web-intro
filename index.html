@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма з валідацією</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <h1>Звʼязатися з нами</h1>
+        <p class="subtitle">Залиште свої дані — ми вам зателефонуємо</p>
+
+        <form id="contactForm">
+            <div class="field">
+                <label>Email</label>
+                <input type="text" id="email" placeholder="example@email.com">
+                <span class="error" id="emailError"></span>
+            </div>
+
+            <div class="field">
+                <label>Телефон</label>
+                <input type="text" id="phone" placeholder="+380XXXXXXXXX">
+                <span class="error" id="phoneError"></span>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Перевірити дані
+            </button>
+        </form>
+
+        <div class="divider">або</div>
+
+        <button id="apiBtn" class="secondary-btn">
+            Отримати дані з API
+        </button>
+
+        <p id="apiResult" class="api-result"></p>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
